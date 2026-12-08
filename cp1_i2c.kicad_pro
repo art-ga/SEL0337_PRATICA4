@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "filename": "cp1_i2c.kicad_pro",
+    "version": 1
+  },
+  "sheets": [
+    [
+      "d3a090da-3775-518e-b8e7-7707d66be00c",
+      "Root"
+    ]
+  ],
+  "boards": [],
+  "libraries": {
+    "pinned_symbol_libs": []
+  }
+}

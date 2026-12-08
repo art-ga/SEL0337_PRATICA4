@@ -1,0 +1,1 @@
+smbus2>=0.4   # alternativa: sudo apt install python3-smbus
